@@ -296,6 +296,7 @@ Low-code and no-code platforms for application building
 - [pgTAP](https://github.com/theory/pgtap) - Unit Testing for PostgreSQL.
 - [RegreSQL](https://github.com/dimitri/regresql) - Regression Testing your SQL queries.
 - [SQLancer](https://github.com/sqlancer/sqlancer) - Automatically test DBMS in order to find logic bugs in their implementation.
+- [spanbolt](https://github.com/strise/spanbolt) - Fast drop-in replacement for the Google Cloud Spanner emulator, for tests and CI.
 
 
 ## HA/Failover/Sharding
