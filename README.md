@@ -109,6 +109,7 @@ For updates on `awesome-db-tools` and thoughts/news about databases/tools/SQL fo
 - [Malewicz](https://github.com/mgramin/malewicz) - Yet Another WEB client for DB schema exploring and performance analysis, but originally created specifically for hacking and extending.
 - [MissionKontrol](https://www.missionkontrol.io) - Modern drag & drop admin panel/client with full user permissions for non-technical users.
 - [ocelotgui](https://github.com/ocelot-inc/ocelotgui) - For MySQL, MariaDB, and Tarantool. Developed for Linux but can run on Windows.
+- [omni-sql](https://github.com/cccadet/omni-sql) - Desktop SQL IDE for PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite and MongoDB, with CTE-aware autocomplete and local DuckDB analysis of query results, CSV and Parquet.
 - [OmniDB](https://github.com/OmniDB/OmniDB) - Web tool for database management.
 - [Pgweb](https://github.com/sosedoff/pgweb) - Web-based database browser for PostgreSQL, written in Go and works on macOS, Linux and Windows machines.
 - [phpLiteAdmin](https://www.phpliteadmin.org) - Web-based SQLite database admin tool written in PHP with support for SQLite3 and SQLite2.
