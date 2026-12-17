@@ -332,6 +332,7 @@ Low-code and no-code platforms for application building
 
 
 ## Reporting
+- [AHEADDB](https://github.com/nazeeh111/AHEADDB) - Add predictions to PostgreSQL data with snapshot-based refresh jobs and checks for stale results.
 - [Chartbrew](https://chartbrew.com) - Create live dashboards, charts, and client reports from multiple databases and services.
 - [Poli](https://github.com/shzlw/poli) - An easy-to-use SQL reporting application built for SQL lovers.
 
