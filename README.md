@@ -292,6 +292,7 @@ Low-code and no-code platforms for application building
 
 
 ## Testing
+- [CAT by justcat.it](https://justcat.it) - Data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline 💰 🔒.
 - [DbFit](https://github.com/dbfit/dbfit) - A database testing framework that supports easy test-driven development of your database code.
 - [pgTAP](https://github.com/theory/pgtap) - Unit Testing for PostgreSQL.
 - [RegreSQL](https://github.com/dimitri/regresql) - Regression Testing your SQL queries.
