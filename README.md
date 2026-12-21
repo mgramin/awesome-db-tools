@@ -328,6 +328,7 @@ Low-code and no-code platforms for application building
 
 ## DevOps
 - [DBmaestro](https://www.dbmaestro.com) - Accelerates release cycles & supports agility across the entire IT ecosystem.
+- [oxid](https://github.com/ops0-ai/oxid) - Infrastructure as code engine that keeps Terraform-compatible state in SQLite or PostgreSQL with one row and lock per resource, queryable with SQL.
 - [Toad DevOps Toolkit](https://www.quest.com/products/toad-devops-toolkit/) - Executes key database development functions within your DevOps workflow —without compromising quality, performance or reliability.
 
 
