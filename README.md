@@ -321,6 +321,7 @@ Low-code and no-code platforms for application building
 
 ## Configuration Tuning
 - [MySQLTuner-perl](https://github.com/major/MySQLTuner-perl) - Script written in Perl that allows you to review a MySQL installation quickly and make adjustments to increase performance and stability.
+- [NoctHost Database Config Generator](https://nocthost.com/tools/database-config-generator) - Free browser-based configuration generator for tuning PostgreSQL, MySQL, and MariaDB server parameters by hardware profile and workload.
 - [PGConfigurator](https://pgconfigurator.cybertec-postgresql.com) - Free online tool to generate an optimized `postgresql.conf`.
 - [pgtune](https://github.com/gregs1104/pgtune) - PostgreSQL configuration wizard.
 - [postgresqltuner.pl](https://github.com/jfcoz/postgresqltuner) - Simple script to analyse your PostgreSQL database configuration, and give tuning advice.
