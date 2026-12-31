@@ -92,6 +92,7 @@ For updates on `awesome-db-tools` and thoughts/news about databases/tools/SQL fo
 - [TOra](https://github.com/tora-tool/tora) - Open source SQL IDE for Oracle, MySQL and PostgreSQL dbs.
 - [Valentina Studio](https://www.valentina-db.com/en/valentina-studio-overview) - Create, administer, query and explore Valentina DB, MySQL, MariaDB, PostgreSQL and SQLite databases for FREE 💰 🔒.
 - [WebDB](https://webdb.app) - Free Efficient Database IDE. Featuring Server Discovery, ERD, Data Generator, AI, NoSQL Structure Manager, Database Versioning and many more.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md specs, color/font tokens, and Tailwind v4 variables from any webpage.
 
 
 ## GUI
